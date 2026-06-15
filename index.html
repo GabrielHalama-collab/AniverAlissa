@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartao de Aniversario</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="screen">
+    <section class="intro" aria-label="Cartao de aniversario">
+      <p class="tiny-label">feliz aniversario</p>
+      <h1 id="personName">Luna</h1>
+
+      <button class="gift-card" id="openCard" type="button" aria-label="Abrir cartao de aniversario">
+        <span class="gift-card__shine"></span>
+        <span class="gift-card__lid"></span>
+        <span class="gift-card__body">
+          <span class="pixel-heart heart-one"></span>
+          <span class="pixel-heart heart-two"></span>
+          <span class="pixel-ribbon"></span>
+        </span>
+      </button>
+
+      <p class="tap-copy">toque no cartao</p>
+      <p class="short-message">Que seu dia seja doce, leve e cheio de carinho.</p>
+    </section>
+
+    <section class="letter" id="letter" aria-hidden="true">
+      <div class="letter__paper">
+        <button class="close-letter" id="closeLetter" type="button" aria-label="Fechar carta">x</button>
+
+        <header class="letter__header">
+          <p class="tiny-label">uma cartinha para voce</p>
+          <h2>Feliz aniversario, <span id="letterName">Luna</span>!</h2>
+        </header>
+
+        <p class="birthday-text">
+          Hoje e um daqueles dias que merecem confete, bolo e um monte de lembrancas boas.
+          Que seu novo ciclo venha com risadas grandes, abracos demorados, sonhos ficando
+          mais perto e muitos momentos fofos para guardar no coracao.
+        </p>
+
+        <div class="photo-strip" id="photoStrip" aria-label="Fotos especiais">
+        </div>
+
+        <div class="music-list" id="musicList" aria-label="Musicas especiais">
+        </div>
+
+        <p class="signature">Com carinho, de alguem que torce muito por voce.</p>
+      </div>
+      <button class="fireworks-button" id="fireworksButton" type="button" aria-label="Comecar show de fogos">
+        show de fogos
+      </button>
+    </section>
+
+    <section class="fireworks-show" id="fireworksShow" aria-hidden="true">
+      <canvas id="fireworksCanvas"></canvas>
+      <div class="fireworks-hint" id="fireworksHint">prepare-se...</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
